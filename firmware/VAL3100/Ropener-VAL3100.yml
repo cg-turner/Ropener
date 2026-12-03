@@ -14,7 +14,7 @@ substitutions:
   # OTA points at Chris's FORK, not upstream. The overrides below (rsense,
   # button pull-ups) are not in upstream binaries, so an upstream OTA would
   # silently undo them. Pointing here means no reachable binary lacks them.
-  ota_repo: "CGNSChris/Ropener"
+  ota_repo: "cg-turner/Ropener"
   # ota_asset MUST stay "Ropener-VAL3100": the release workflow names its
   # artefacts from it and the device fetches <asset>.ota.bin by that name.
   ota_asset: "Ropener-VAL3100"
