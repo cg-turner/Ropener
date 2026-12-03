@@ -61,7 +61,7 @@ jobs:
           grep -q "rsense: 0.11" resolved.yaml || {
             echo "::error::rsense override lost - expected 0.11 (110 mOhm for BTT modules)"
             grep -n "rsense" resolved.yaml || true; exit 1; }
-          grep -q "CGNSChris/Ropener/releases/latest/download/Ropener-VAL3100.ota.bin" resolved.yaml || {
+          grep -q "cg-turner/Ropener/releases/latest/download/Ropener-VAL3100.ota.bin" resolved.yaml || {
             echo "::error::OTA no longer points at the fork - an upstream binary would undo the overrides"
             grep -n "releases/latest" resolved.yaml || true; exit 1; }
           N=$(grep -c "pullup: true" resolved.yaml || true)
